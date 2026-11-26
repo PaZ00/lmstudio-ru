@@ -412,7 +412,7 @@ node src/bundle-one.cjs src rusi-lmstudio.js
 Русификатор бесплатный и без рекламы. Если он сэкономил вам время:
 
 <!-- Замените на свою ссылку -->
-<a href="https://boosty.to/PaZ00">
+<a href="https://boosty.to/paz_00/donate">
   <img src="https://img.shields.io/badge/Boosty-поддержать-ff6b35?style=for-the-badge" alt="Boosty">
 </a>
 
