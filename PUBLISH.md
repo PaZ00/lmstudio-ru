@@ -33,7 +33,7 @@
 
 ## Шаг 2. Замените плейсхолдеры
 
-В файлах остались заглушки `ВАШ_ЛОГИН` — замените на свой ник.
+В файлах остались заглушки `PaZ00` — замените на свой ник.
 
 ```powershell
 cd C:\Users\KATRUSYA\Documents\deepseek-harness\default-workspace\lmstudio-ru\repo
@@ -41,14 +41,14 @@ cd C:\Users\KATRUSYA\Documents\deepseek-harness\default-workspace\lmstudio-ru\re
 # Замените на свой логин
 $login = "ваш-логин"
 
-(Get-Content README.md -Raw) -replace 'ВАШ_ЛОГИН', $login | Set-Content README.md -Encoding UTF8
-(Get-Content .github\ISSUE_TEMPLATE\bug_report.yml -Raw) -replace 'ВАШ_ЛОГИН', $login | Set-Content .github\ISSUE_TEMPLATE\bug_report.yml -Encoding UTF8
+(Get-Content README.md -Raw) -replace 'PaZ00', $login | Set-Content README.md -Encoding UTF8
+(Get-Content .github\ISSUE_TEMPLATE\bug_report.yml -Raw) -replace 'PaZ00', $login | Set-Content .github\ISSUE_TEMPLATE\bug_report.yml -Encoding UTF8
 ```
 
 Также замените ссылку на Boosty в README, если хотите принимать донаты:
 
 ```powershell
-(Get-Content README.md -Raw) -replace 'https://boosty.to/ВАШ_ЛОГИН', 'https://boosty.to/ваш-boosty' | Set-Content README.md -Encoding UTF8
+(Get-Content README.md -Raw) -replace 'https://boosty.to/PaZ00', 'https://boosty.to/ваш-boosty' | Set-Content README.md -Encoding UTF8
 ```
 
 ---
@@ -62,7 +62,7 @@ git init
 git add .
 git commit -m "Русификатор LM Studio 0.4.29"
 git branch -M main
-git remote add origin https://github.com/ВАШ_ЛОГИН/lmstudio-ru.git
+git remote add origin https://github.com/PaZ00/lmstudio-ru.git
 git push -u origin main
 ```
 
@@ -96,7 +96,7 @@ git config --global credential.helper manager
 Файлы `install-ru.cmd` и `rusi-lmstudio.js` лучше отдавать через **Releases**,
 а не из репозитория — так удобнее скачивать.
 
-1. Откройте `https://github.com/ВАШ_ЛОГИН/lmstudio-ru/releases/new`
+1. Откройте `https://github.com/PaZ00/lmstudio-ru/releases/new`
 2. Заполните:
 
 | Поле | Значение |
@@ -160,7 +160,7 @@ git config --global credential.helper manager
 
 ## Проверка
 
-Откройте `https://github.com/ВАШ_ЛОГИН/lmstudio-ru` — должно быть:
+Откройте `https://github.com/PaZ00/lmstudio-ru` — должно быть:
 
 - ✅ README с двумя скриншотами рядом
 - ✅ Ссылка на релиз справа
@@ -202,7 +202,7 @@ git config --global credential.helper manager
 ### `error: remote origin already exists`
 
 ```powershell
-git remote set-url origin https://github.com/ВАШ_ЛОГИН/lmstudio-ru.git
+git remote set-url origin https://github.com/PaZ00/lmstudio-ru.git
 ```
 
 ### Файлы не попадают в репозиторий
@@ -233,7 +233,7 @@ git init
 git add .
 git commit -m "Русификатор LM Studio 0.4.29"
 git branch -M main
-git remote add origin https://github.com/ВАШ_ЛОГИН/lmstudio-ru.git
+git remote add origin https://github.com/PaZ00/lmstudio-ru.git
 git push -u origin main
 ```
 
@@ -244,7 +244,7 @@ git push -u origin main
 После публикации ссылку можно давать кому угодно:
 
 ```
-https://github.com/ВАШ_ЛОГИН/lmstudio-ru
+https://github.com/PaZ00/lmstudio-ru
 ```
 
 Люди скачивают два файла из Releases, запускают `.cmd` — и у них русский
