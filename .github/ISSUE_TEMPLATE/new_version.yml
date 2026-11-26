@@ -1,0 +1,47 @@
+name: 🌍 Новая версия LM Studio
+description: Вышло обновление и перевод не применился
+title: "[Версия] "
+labels: ["new-version"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        После обновления LM Studio перевод затирается — это нормально.
+        Просто запустите `install-ru.cmd` снова.
+
+        Если после повторного запуска что-то осталось английским
+        или сломалось — заполните форму ниже.
+
+  - type: input
+    id: version
+    attributes:
+      label: Новая версия LM Studio
+      placeholder: "0.4.30 (build 1)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: result
+    attributes:
+      label: Что произошло после повторного запуска
+      options:
+        - Всё применилось, проблем нет
+        - Установщик выдал ошибку
+        - Часть интерфейса осталась английской
+        - Что-то сломалось
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Вывод установщика
+      render: text
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Что именно осталось английским или сломалось
+      placeholder: |
+        Например: на странице «Разработчик» осталось
+        «Runtime Settings» и «Use LM Studio Engine Protocol»

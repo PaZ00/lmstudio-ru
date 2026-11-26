@@ -1,0 +1,29 @@
+# Нормализация переводов строк.
+#
+# ВАЖНО: install-ru.cmd требует CRLF — cmd.exe не разбирает файл с LF.
+# Поэтому для .cmd принудительно сохраняем CRLF в репозитории,
+# а для остальных текстовых файлов используем LF.
+* text=auto eol=lf
+
+# Файлы, которым нужен CRLF обязательно.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Бинарные файлы — без обработки.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.zip binary
+
+# Явно текстовые.
+*.js text eol=lf
+*.cjs text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

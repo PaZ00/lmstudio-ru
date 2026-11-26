@@ -1,0 +1,50 @@
+# Зависимости
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Сборка
+build/
+*.tgz
+
+# Резервные копии и временные файлы
+*.bak
+*.bak-*
+*.backup
+*.orig
+*.tmp
+*.rusi-new
+.rusi-probe-*.js
+
+# Копии бандлов LM Studio — проприетарный код, публиковать нельзя
+backup/
+backup-*/
+*.before-*.js
+main_window.js
+index.js
+
+# Рабочие данные и диагностика
+work/
+scratch/
+*.log
+
+# Снимки экрана (кроме тех, что нужны для README)
+*.png
+!docs/before.jpg
+!docs/after.jpg
+
+# Редакторы и ОС
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Секреты
+.env
+.env.*
+*.pem
+*.key
+credentials.json

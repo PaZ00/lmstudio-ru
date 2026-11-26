@@ -1,0 +1,67 @@
+name: 🐛 Сообщить об ошибке
+description: Что-то не работает или сломалось после установки
+title: "[Баг] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за сообщение! Чем точнее опишете — тем быстрее починю.
+
+  - type: input
+    id: lmstudio-version
+    attributes:
+      label: Версия LM Studio
+      description: Видно в Настройки → Общие → Установлено
+      placeholder: "0.4.29 (build 2)"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Версия Windows
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Что произошло
+      options:
+        - Приложение не запускается после установки
+        - Окно пустое или белое
+        - Вкладки не переключаются
+        - Часть интерфейса осталась английской
+        - Установщик выдал ошибку
+        - Другое
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Подробности
+      description: Что делали, что ожидали, что получилось
+      placeholder: |
+        Запустил install-ru.cmd, установка прошла успешно.
+        Открыл LM Studio — окно пустое, ничего не отображается.
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Вывод установщика
+      description: Скопируйте всё, что вывел install-ru.cmd
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверки
+      options:
+        - label: Пробовал `install-ru.cmd --restore` — не помогло
+        - label: Node.js установлен (проверил `node --version`)
+        - label: Антивирус не блокировал
